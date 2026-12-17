@@ -1,0 +1,44 @@
+# Local environments and Python artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Original data, audio, cached embeddings, and generated outputs
+/Data/
+/Audio/
+/Results/
+/Figures/
+/manuscript/
+/resources/
+/.release/
+*.pt
+*.pth
+*.wav
+*.flac
+*.mp3
+*.xlsx
+*.xls
+*.csv
+*.npz
+*.zip
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+Rplots.pdf
+
+# External dependency checkout and local editor settings
+/EfficientAT/
+.idea/
+.vscode/
+.env
+.env.*
+Thumbs.db
+.DS_Store

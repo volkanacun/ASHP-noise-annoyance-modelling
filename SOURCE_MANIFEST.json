@@ -1,0 +1,93 @@
+{
+  "prepared_on": "2026-11-20",
+  "description": "Curated publication source snapshot with December manuscript revision analyses. Packaged checksums refer to UTF-8 files with LF line endings.",
+  "source": {
+    "head_commit": "372889689df70dcaf53de7dc8571e8fc97e3c731",
+    "branch": "feature/switch-to-EfficientAT",
+    "included_working_tree_changes": true,
+    "note": "The source working tree contained uncommitted manuscript changes. HEAD alone is not the packaged revision; source_sha256 records each actual input file."
+  },
+  "efficientat": {
+    "repository": "https://github.com/fschmid56/EfficientAT",
+    "revision": "a425fdce92572e602a1d5634799bd9f1f2efa806",
+    "model": "mn10_as",
+    "vendored": false
+  },
+  "excluded": [
+    "original data and audio",
+    "cached embeddings and model weights",
+    "saved models, predictions, and generated results",
+    "manuscript files and internal notes",
+    "plot-generation scripts",
+    "legacy CNN14/PANNs pipelines",
+    "original Git history"
+  ],
+  "changes_documented_in": "docs/REPRODUCIBILITY.md",
+  "files": [
+    {
+      "file": "baseline_models.py",
+      "source_sha256": "8104e8eec73d3b4f1fc7f388325ea76cb8ca77ca8dec2ec947fefc66a1ed9b19",
+      "packaged_sha256": "10cca1a2a5ade8b1f142eaecf246fa5044ba946b67e5b7a2f7fa0cfc14d1ffae"
+    },
+    {
+      "file": "config_combined.py",
+      "source_sha256": "e2a86367ed4f8d01337058a33b386805b18df1e7f2d05b9c0d4dcf528dd97d9f",
+      "packaged_sha256": "cbf89d0d18ffd85e838c98c33b1b75fc29dfa38d8da0d658dc609249ad1ff040"
+    },
+    {
+      "file": "datasets_combined_EffAT.py",
+      "source_sha256": "17e627ccec28dbdde1f982b55a7d32d8032181154dbc70644fb574c6f4a75c81",
+      "packaged_sha256": "5823f16b871653844b375bf065ce5b09053d4133bdd5b3c71dd142c6a82f95e6"
+    },
+    {
+      "file": "extract_embeddings_efficientat.py",
+      "source_sha256": "b70b18f69f0820137018b607f6df2d7eba9387f40e5627a03d35ec4f93a710da",
+      "packaged_sha256": "e1af8d6e8beb0be02fd3f1c5d4316e13c89b78107730ded98b199100e6884f01"
+    },
+    {
+      "file": "harmonize_datasets.py",
+      "source_sha256": "aca1d7ff55aaad85a46907b3c39b7ae8cdf24553118e1d587feef19dec5ce710",
+      "packaged_sha256": "d6c5713163bb91be867d0ea88a28071152f86c26a41474f24d708b709a326396"
+    },
+    {
+      "file": "train_all_combined.py",
+      "source_sha256": "d6b16326893c96fed3536cf57a9211b26e80be57d88487d1b796ffc774bbb895",
+      "packaged_sha256": "4546bd87ef97433a65687ccb4ab9d4721601cea9cc7bdd060836ade5d338152b"
+    },
+    {
+      "file": "summarize_combined_results.py",
+      "source_sha256": "b3b03a14218a9f358541c955101f48ce14e94d32f1b22fcd16a4bbaa9657b0ae",
+      "packaged_sha256": "9628641d6ebbc303e154e65649db7b61c717f915648740d201dc05b3dd84965e"
+    },
+    {
+      "file": "collinearity_comparison_paper.py",
+      "source_sha256": "58be358fb8f16fbb989b426fa211664c66f1931673dabf0aa379df9a5d8bc7c4",
+      "packaged_sha256": "d97087bfd6d7b5f13e22a65a614aafcf87360ccc01c3e96272f49a236f005dae"
+    },
+    {
+      "file": "diagnose_tonality.py",
+      "source_sha256": "19f8ad9385348491a5de68418c8155d91bf99f10c57ffd1f0101c6df22de7791",
+      "packaged_sha256": "19f8ad9385348491a5de68418c8155d91bf99f10c57ffd1f0101c6df22de7791"
+    },
+    {
+      "file": "R/laeq_only_regression.R",
+      "source_sha256": "7e865036eabee6148d70e23bbd87f36de889ceadec754e373e393c1f3ee94fb0",
+      "packaged_sha256": "5a489a22b6357e8f860af54bc079ff08bfff28d2d0c0c4b983d30ada454d5eee"
+    },
+    {
+      "file": "R/acta_fusion_LMM.R",
+      "source_sha256": "994ec0c8533a06a51049a329b3ea1325a61445a17cb8f21a35a89f882824aa2b",
+      "packaged_sha256": "045877b989d98d7e9784b1a58bb342fc666487eb6174e700d8001c20869d999a"
+    },
+    {
+      "file": "R/operating_condition_analysis.R",
+      "source_sha256": "3edfd3e56a92e78ce3d02ab5d3a70afcbd4ed08f67cdab0329f6b47afc01ea6f",
+      "packaged_sha256": "2adee59ade4e996e41c366e03702e7d3bb6826231f2a11d65cfc0a958cefde16"
+    },
+    {
+      "file": "generate_neural_cv_folds.py",
+      "packaged_sha256": "513bc81f2825b2be664f4e883b1d99677573c43db28e29006dcb5a508b425be8"
+    }
+  ],
+  "updated_on": "2026-12-17"
+}

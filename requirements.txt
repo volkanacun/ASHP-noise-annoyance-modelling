@@ -1,0 +1,12 @@
+# Direct runtime dependencies from the reference Python 3.11 environment.
+# Install the matching PyTorch CPU/CUDA wheels first; see README.md.
+torch==2.5.1
+torchaudio==2.5.1
+torchvision==0.20.1
+numpy==2.3.5
+pandas==3.0.0
+scikit-learn==1.8.0
+scipy==1.17.0
+openpyxl==3.1.5
+soundfile==0.13.1
+tqdm==4.67.3

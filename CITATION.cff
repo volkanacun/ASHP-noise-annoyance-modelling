@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript when using this code."
+type: software
+title: "ASHP Noise Annoyance Prediction"
+abstract: >-
+  Research code accompanying A Multimodal Deep Learning Framework for
+  Predicting Air Source Heat Pump Noise Annoyance, by V. Acun and A. J. Torija.
+  Combines frozen EfficientAT embeddings and structured predictors using
+  participant-grouped cross-validation and masked emotional-response features.
+authors:
+  - family-names: Acun
+    given-names: Volkan
+    affiliation: University of Salford
+license: MIT
+keywords:
+  - air source heat pumps
+  - noise annoyance
+  - multimodal learning
+  - EfficientAT
