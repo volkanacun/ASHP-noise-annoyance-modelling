@@ -60,9 +60,9 @@
       "packaged_sha256": "9628641d6ebbc303e154e65649db7b61c717f915648740d201dc05b3dd84965e"
     },
     {
-      "file": "collinearity_comparison_paper.py",
+      "file": "collinearity_comparison.py",
       "source_sha256": "58be358fb8f16fbb989b426fa211664c66f1931673dabf0aa379df9a5d8bc7c4",
-      "packaged_sha256": "d97087bfd6d7b5f13e22a65a614aafcf87360ccc01c3e96272f49a236f005dae"
+      "packaged_sha256": "680e36baf9ddef781a9a8c177e6be04a8ae5850fe0fe76430c52c323ab7d487d"
     },
     {
       "file": "diagnose_tonality.py",

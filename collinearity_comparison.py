@@ -17,7 +17,7 @@ Outputs are written to:
     Results/collinearity_current_feature_sets
 
 Usage:
-    python collinearity_comparison_paper.py
+    python collinearity_comparison.py
 """
 
 from __future__ import annotations

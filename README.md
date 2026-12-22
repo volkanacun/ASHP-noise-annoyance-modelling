@@ -117,7 +117,7 @@ data-handling rules, not the numerical results reported in the manuscript.
 | `config_combined.py` | Select feature sets, paths, and hyperparameters |
 | `train_all_combined.py` | Train with grouped folds and save validation metrics |
 | `summarize_combined_results.py` | Export aggregate CSV and Markdown summaries |
-| `collinearity_comparison_paper.py` | Export correlations, VIFs, and statistical tables |
+| `collinearity_comparison.py` | Export correlations, VIFs, and statistical tables |
 | `diagnose_tonality.py` | Run the supplementary tonality/redundancy screening |
 | `generate_neural_cv_folds.py` | Recreate the participant-grouped fold assignments locally |
 | `R/` | Run the sound-level regression, mixed-effects benchmark, and operating-condition analysis |

@@ -19,7 +19,7 @@ import config_combined as config
 from datasets_combined_EffAT import CombinedDataset
 import extract_embeddings_efficientat as extraction
 import harmonize_datasets as harmonization
-import collinearity_comparison_paper as collinearity
+import collinearity_comparison as collinearity
 import diagnose_tonality as tonality
 import summarize_combined_results as summary
 import train_all_combined as training

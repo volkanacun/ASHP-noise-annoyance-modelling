@@ -101,7 +101,7 @@ hardware, model ordering, and launch sequence can affect reproduced numbers.
 ## Statistical Analyses
 
 ```bash
-python collinearity_comparison_paper.py
+python collinearity_comparison.py
 python diagnose_tonality.py
 ```
 
